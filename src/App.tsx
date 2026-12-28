@@ -1,36 +1,56 @@
+import { useEffect } from 'react'
+import { Navigate, Route, Routes, useLocation, useNavigate } from 'react-router'
 import NavBar from './components/NavBar/NavBar'
 import ContactBar from './components/ContactBar/ContactBar'
-import Hero from './components/Hero/Hero'
-import About from './components/About/About'
-import Services from './components/Services/Services'
-import ConstructionServices from './components/ConstructionServices/ConstructionServices'
-import Features from './components/Features/Features'
-import Projects from './components/Projects/Projects'
-import Testimonials from './components/testimonials/testimonials'
-import FAQ from './components/FAQ/FAQ'
-import CTA from './components/CTA/CTA'
 import Footer from './components/Footer/Footer'
-import Contact from './components/contact/contact'
+import Home from './pages/Home'
+import WhatWeDo from './pages/WhatWeDo'
+import Industries from './pages/Industries'
+import OurWork from './pages/OurWork'
+import Insights from './pages/Insights'
+import AboutUs from './pages/AboutUs'
+import ContactUs from './pages/ContactUs'
+import { routes } from './routes'
 import './App.css'
 
+const pages = {
+  home: <Home />,
+  services: <WhatWeDo />,
+  industries: <Industries />,
+  projects: <OurWork />,
+  insights: <Insights />,
+  about: <AboutUs />,
+  contact: <ContactUs />,
+}
+
 const App = () => {
+  const { pathname, hash } = useLocation()
+  const navigate = useNavigate()
+
+  // Old links such as "#contact" now open the matching page.
+  useEffect(() => {
+    const target = routes.find((route) => route.legacyHash === hash)
+    if (target) navigate(target.path, { replace: true })
+  }, [hash, navigate])
+
+  // A new page starts at the top.
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }, [pathname])
+
   return (
     <>
       <ContactBar />
       <NavBar />
 
-      <div className="App">
-        <Hero />
-        <About />
-        <Services />
-        <ConstructionServices />
-        <Features />
-        <Projects />
-        <Testimonials />
-        <FAQ />
-        <Contact />
-        <CTA />
-      </div>
+      <main className="App">
+        <Routes>
+          {routes.map(({ path, key }) => (
+            <Route key={key} path={path} element={pages[key]} />
+          ))}
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </main>
       <Footer />
     </>
   )

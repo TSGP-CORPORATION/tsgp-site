@@ -1,89 +1,72 @@
 import React, { useState, useEffect } from 'react'
+import { Link, NavLink, useLocation } from 'react-router'
 import { useLanguage } from '../../i18n/LanguageContext'
+import { routes, contactPath } from '../../routes'
 import './NavBar.css'
 
+// Must match the collapse breakpoint in NavBar.css
+const DESKTOP_QUERY = '(min-width: 1281px)'
+
 const NavBar = () => {
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
   const { language, setLanguage, languages, t } = useLanguage()
+  const { pathname } = useLocation()
 
-  const navLinks = [
-    { href: '#home', label: t.nav.links.home },
-    { href: '#about', label: t.nav.links.about },
-    { href: '#services', label: t.nav.links.services },
-    { href: '#projects', label: t.nav.links.projects },
-    { href: '#contact', label: t.nav.links.contact },
-  ]
+  const closeMenu = () => setIsMenuOpen(false)
 
-  const toggleMobileMenu = () => {
-    setIsMobileMenuOpen(!isMobileMenuOpen)
-  }
-
-  const closeMobileMenu = () => {
-    setIsMobileMenuOpen(false)
-  }
-
-  // Close mobile menu when clicking on a link
-  const handleLinkClick = () => {
-    closeMobileMenu()
-  }
-
-  // Close mobile menu on window resize if it becomes desktop size
+  // Close the menu when the page changes (including the browser's back button)
   useEffect(() => {
-    const handleResize = () => {
-      if (window.innerWidth > 900 && isMobileMenuOpen) {
-        closeMobileMenu()
-      }
+    closeMenu()
+  }, [pathname])
+
+  // Close the menu when the screen becomes wide enough for the full bar
+  useEffect(() => {
+    const desktop = window.matchMedia(DESKTOP_QUERY)
+    const handleChange = (event) => {
+      if (event.matches) closeMenu()
     }
 
-    window.addEventListener('resize', handleResize)
-    return () => window.removeEventListener('resize', handleResize)
-  }, [isMobileMenuOpen])
+    desktop.addEventListener('change', handleChange)
+    return () => desktop.removeEventListener('change', handleChange)
+  }, [])
 
-  // Prevent body scroll when mobile menu is open
+  // Prevent the page from scrolling behind the open menu
   useEffect(() => {
-    if (isMobileMenuOpen) {
-      document.body.style.overflow = 'hidden'
-    } else {
-      document.body.style.overflow = 'unset'
-    }
-
+    document.body.style.overflow = isMenuOpen ? 'hidden' : ''
     return () => {
-      document.body.style.overflow = 'unset'
+      document.body.style.overflow = ''
     }
-  }, [isMobileMenuOpen])
+  }, [isMenuOpen])
 
   return (
     <>
-      <div className="nav-bar">
-        <div className="nav-bar-left">
-          <div className="logo-container">
-            <img src="/53c0d178-b698-4c51-bc93-229132f6fc51 - Modifié.png" alt="" />
+      <header className="nav-bar">
+        <Link to="/" className="logo-container" aria-label={t.nav.links.home} onClick={closeMenu}>
+          <img src="/53c0d178-b698-4c51-bc93-229132f6fc51 - Modifié.png" alt="" />
+        </Link>
 
-          </div>
-        </div>
-        
-        {/* Mobile Menu Toggle Button */}
-        <button 
-          className={`mobile-menu-toggle ${isMobileMenuOpen ? 'active' : ''}`}
-          onClick={toggleMobileMenu}
+        <button
+          type="button"
+          className={`mobile-menu-toggle ${isMenuOpen ? 'active' : ''}`}
+          onClick={() => setIsMenuOpen((open) => !open)}
           aria-label={t.nav.menuLabel}
+          aria-expanded={isMenuOpen}
         >
           <span></span>
           <span></span>
           <span></span>
         </button>
-        
-        <div className={`nav-bar-right ${isMobileMenuOpen ? 'active' : ''}`}>
-          <div className="menus">
-            {navLinks.map((link, index) => (
-              <React.Fragment key={link.href}>
-                <a href={link.href} onClick={handleLinkClick}>{link.label}</a>
-                {index < navLinks.length - 1 && <span className="separator">/</span>}
-              </React.Fragment>
-            ))}
-          </div>
 
-          <div className="language-switcher" aria-label={t.nav.languageLabel}>
+        <div className={`nav-bar-right ${isMenuOpen ? 'active' : ''}`}>
+          <nav className="menus">
+            {routes.map(({ path, key }) => (
+              <NavLink key={key} to={path} end={path === '/'} onClick={closeMenu}>
+                {t.nav.links[key]}
+              </NavLink>
+            ))}
+          </nav>
+
+          <div className="language-switcher" role="group" aria-label={t.nav.languageLabel}>
             {Object.keys(languages).map((lang) => (
               <button
                 key={lang}
@@ -96,21 +79,17 @@ const NavBar = () => {
               </button>
             ))}
           </div>
-          
-          <button className="get-quote-btn" onClick={handleLinkClick}>
+
+          <Link to={contactPath} className="get-quote-btn" onClick={closeMenu}>
             <span>{t.nav.quote}</span>
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M6 3L11 8L6 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M6 3L11 8L6 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-          </button>
+          </Link>
         </div>
-      </div>
-      
-      {/* Overlay for mobile menu */}
-      <div 
-        className={`nav-overlay ${isMobileMenuOpen ? 'active' : ''}`}
-        onClick={closeMobileMenu}
-      ></div>
+      </header>
+
+      <div className={`nav-overlay ${isMenuOpen ? 'active' : ''}`} onClick={closeMenu}></div>
     </>
   )
 }

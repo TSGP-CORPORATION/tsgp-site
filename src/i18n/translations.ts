@@ -15,14 +15,20 @@ export const translations = {
     nav: {
       menuLabel: 'Toggle mobile menu',
       links: {
-        home: 'Home',
-        about: 'About',
-        services: 'Services',
-        projects: 'Projects',
-        contact: 'Contact',
+        home: 'Homepage',
+        services: 'What we do',
+        industries: 'Industries',
+        projects: 'Our work',
+        insights: 'Insights',
+        about: 'About us',
+        contact: 'Contact us',
       },
       quote: 'Get a Quote',
       languageLabel: 'Language',
+    },
+    insights: {
+      title: 'Insights',
+      text: 'Our articles are coming soon.',
     },
     hero: {
       title: 'TECH FOR SOLUTIONS',
@@ -326,13 +332,19 @@ export const translations = {
       menuLabel: 'Ouvrir le menu mobile',
       links: {
         home: 'Accueil',
+        services: 'Nos services',
+        industries: 'Secteurs',
+        projects: 'Réalisations',
+        insights: 'Actualités',
         about: 'À propos',
-        services: 'Services',
-        projects: 'Projets',
         contact: 'Contact',
       },
       quote: 'Demander un devis',
       languageLabel: 'Langue',
+    },
+    insights: {
+      title: 'Actualités',
+      text: 'Nos articles arrivent bientôt.',
     },
     hero: {
       title: 'TECH FOR SOLUTIONS',

@@ -1,0 +1,9 @@
+.insights {
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
