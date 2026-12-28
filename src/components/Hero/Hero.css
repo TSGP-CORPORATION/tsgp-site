@@ -1,26 +1,40 @@
 /* Hero Section */
 .hero {
   position: relative;
-  min-height: 100vh;
+  min-height: calc(100vh - 122px); /* 122px = the two bars */
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image: url('https://www.yankodesign.com/images/design_news/2020/06/all-black-desk-setups-that-will-inspire-you-to-adapt-this-modern-minimal-trend/01-Black-Desk-Setup_-minimal_modern_hero3.jpg');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
   overflow: hidden;
   image-rendering: auto;
 }
 
-.hero-overlay {
+/* Slides are stacked; only the active one is visible */
+.hero-slide {
   position: absolute;
-  top: 0;
+  inset: 0;
+  clip-path: inset(0); /* keeps the fixed photo inside the hero */
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.hero-slide-image {
+  position: fixed; /* the photo stays still while the page scrolls */
+  top: 83px; /* height of the nav bar */
+  right: 0;
+  bottom: 0;
   left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(135deg, rgba(10, 30, 80, 0.78) 0%, rgba(10, 30, 60, 0.60) 100%);
-  z-index: 1;
+  background-size: cover;
+}
+
+.hero-slide.active {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide {
+    transition: none;
+  }
 }
 
 .hero-content {
@@ -136,7 +150,11 @@
 @media (max-width: 768px) {
   .hero {
     min-height: 80vh;
-    background-attachment: scroll;
+  }
+
+  .hero-slide-image {
+    position: absolute;
+    top: 0;
   }
   
   .hero-content {

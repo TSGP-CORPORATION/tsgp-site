@@ -1,10 +1,31 @@
-import React from 'react'
+import React, { useState, useEffect } from 'react'
 import { motion as Motion } from 'framer-motion'
 import { useLanguage } from '../../i18n/LanguageContext'
 import './Hero.css'
 
+// Put your images in the public folder and list them here
+// position: which part of the photo stays in view (0% = top, 100% = bottom)
+const HERO_IMAGES = [
+  { src: '/hero.jpeg', position: 'center 10%' },
+  { src: '/hero-1.jpeg', position: 'center 35%' },
+  { src: '/hero-2.jpeg', position: 'center 0%' },
+  { src: '/hero-3.jpeg', position: 'center 45%' },
+  { src: '/hero-4.jpeg', position: 'center 10%' },
+]
+
+const SLIDE_DURATION = 5000 // 5 seconds
+
 const Hero = () => {
   const { t } = useLanguage()
+  const [activeSlide, setActiveSlide] = useState(0)
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setActiveSlide((current) => (current + 1) % HERO_IMAGES.length)
+    }, SLIDE_DURATION)
+
+    return () => clearInterval(timer)
+  }, [])
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -44,7 +65,18 @@ const Hero = () => {
 
   return (
     <section className="hero" id="home">
-      <div className="hero-overlay"></div>
+      {HERO_IMAGES.map(({ src, position }, index) => (
+        <div
+          key={src}
+          className={`hero-slide ${index === activeSlide ? 'active' : ''}`}
+          aria-hidden="true"
+        >
+          <div
+            className="hero-slide-image"
+            style={{ backgroundImage: `url("${src}")`, backgroundPosition: position }}
+          />
+        </div>
+      ))}
       <Motion.div
         className="hero-content"
         variants={containerVariants}
