@@ -30,13 +30,131 @@ export const translations = {
       title: 'Insights',
       text: 'Our articles are coming soon.',
     },
+    home: {
+      "intro": {
+        "title": "Who we are",
+        "text": "TSGP General Solutions Corporation is a software company based in Yaoundé. We help businesses turn everyday problems into secure tools that people find easy to use.",
+        "link": "Learn more about us"
+      },
+      "whatWeDo": {
+        "title": "What we do",
+        "link": "Read more",
+        "branches": [
+          {
+            "name": "Consulting",
+            "headline": "We build for your business",
+            "text": "For organizations that need a problem solved. You bring the challenge, and we design and deliver the solution.",
+            "services": [
+              "Custom software development",
+              "Digital transformation",
+              "Data and analytics",
+              "System integration",
+              "IT strategy and consulting",
+              "Support and maintenance"
+            ]
+          },
+          {
+            "name": "Ventures",
+            "headline": "We build new businesses",
+            "text": "For ideas that can become products of their own. We take them from a first concept to the market.",
+            "services": [
+              "Idea validation",
+              "Prototypes and MVPs",
+              "Product design",
+              "Our own digital products",
+              "Launch support",
+              "Product growth"
+            ]
+          }
+        ]
+      },
+      "industries": {
+        "title": "Industries we serve",
+        "intro": "Every sector works differently. We start with how yours runs.",
+        "link": "Explore industries",
+        "items": [
+          {
+            "key": "retail",
+            "name": "Retail and distribution"
+          },
+          {
+            "key": "hospitality",
+            "name": "Hospitality and restaurants"
+          },
+          {
+            "key": "education",
+            "name": "Education"
+          },
+          {
+            "key": "construction",
+            "name": "Construction"
+          },
+          {
+            "key": "media",
+            "name": "Media"
+          }
+        ],
+        "other": {
+          "name": "Other sectors"
+        }
+      },
+      "work": {
+        "title": "Selected work",
+        "count": "Projects",
+        "link": "See our work",
+        "items": [
+          {
+            "title": "YamoVite",
+            "category": "Restaurant platform · TSGP product",
+            "description": "Customers scan a QR code at their table to order or call a waiter. The restaurant keeps taking orders when the internet is down.",
+            "outcome": "In development"
+          },
+          {
+            "title": "Retail and inventory system",
+            "category": "Retail · Offline first",
+            "description": "One view of stock, sales, transfers and customer credit across a warehouse and three stores.",
+            "outcome": "In development"
+          },
+          {
+            "title": "Auto parts e-commerce platform",
+            "category": "E-commerce · Automotive",
+            "description": "An online catalogue for new and used car parts and engines, with ordering, workshop appointments and WhatsApp alerts.",
+            "outcome": "In development"
+          }
+        ]
+      },
+      "why": {
+        "title": "Why TSGP",
+        "items": [
+          {
+            "title": "Reliability",
+            "text": "We test our software before you depend on it."
+          },
+          {
+            "title": "Security",
+            "text": "Protecting your data is part of the design from the first day."
+          },
+          {
+            "title": "Offline first",
+            "text": "We can build tools that keep working when the internet does not."
+          },
+          {
+            "title": "Local relevance",
+            "text": "We build for the way businesses work in Cameroon."
+          }
+        ]
+      },
+      "contact": {
+        "title": "Bring us a problem. Let's work out what solving it is worth.",
+        "button": "Get in touch"
+      }
+    },
     hero: {
-      title: 'TECH FOR SOLUTIONS',
-      subtitle: 'General Solution Corporation',
-      description:
-        'We find and deploy secure software solutions that make work easier and improve business service performance for a better Cameroon.',
-      primaryCta: 'Get Started',
-      secondaryCta: 'Our Services',
+      title: 'Engineering technology for the way businesses should operate.',
+      subtitle: 'CONSULTING · VENTURES · TECHNOLOGY',
+      description: 'We design and deliver reliable software, digital systems and technology solutions that help organizations operate better, adapt faster and grow with confidence.',
+      primaryCta: 'Explore what we do',
+      secondaryCta: 'Discuss a project',
     },
     about: {
       label: 'About Us',
@@ -214,6 +332,7 @@ export const translations = {
           category: 'Web Development',
           description:
             'A full-featured school website for a vocational training institution specializing in tech, electrical, and solar training.',
+          outcome: 'Delivered on schedule.',
         },
       ],
     },
@@ -346,13 +465,131 @@ export const translations = {
       title: 'Actualités',
       text: 'Nos articles arrivent bientôt.',
     },
+    home: {
+      "intro": {
+        "title": "Qui sommes-nous",
+        "text": "TSGP General Solutions Corporation est une entreprise de logiciels basée à Yaoundé. Nous aidons les entreprises à transformer leurs problèmes quotidiens en outils sécurisés et faciles à utiliser.",
+        "link": "En savoir plus sur nous"
+      },
+      "whatWeDo": {
+        "title": "Ce que nous faisons",
+        "link": "En savoir plus",
+        "branches": [
+          {
+            "name": "Conseil",
+            "headline": "Nous développons pour votre entreprise",
+            "text": "Pour les organisations qui ont un problème à résoudre. Vous apportez le défi, nous concevons et livrons la solution.",
+            "services": [
+              "Développement logiciel sur mesure",
+              "Transformation digitale",
+              "Données et analyses",
+              "Intégration de systèmes",
+              "Stratégie et conseil IT",
+              "Support et maintenance"
+            ]
+          },
+          {
+            "name": "Ventures",
+            "headline": "Nous créons de nouvelles activités",
+            "text": "Pour les idées qui peuvent devenir des produits à part entière. Nous les menons du premier concept jusqu’au marché.",
+            "services": [
+              "Validation d’idées",
+              "Prototypes et MVP",
+              "Conception de produits",
+              "Nos propres produits numériques",
+              "Accompagnement au lancement",
+              "Croissance des produits"
+            ]
+          }
+        ]
+      },
+      "industries": {
+        "title": "Les secteurs que nous servons",
+        "intro": "Chaque secteur travaille à sa façon. Nous partons de la vôtre.",
+        "link": "Voir les secteurs",
+        "items": [
+          {
+            "key": "retail",
+            "name": "Commerce et distribution"
+          },
+          {
+            "key": "hospitality",
+            "name": "Hôtellerie et restauration"
+          },
+          {
+            "key": "education",
+            "name": "Éducation"
+          },
+          {
+            "key": "construction",
+            "name": "Construction"
+          },
+          {
+            "key": "media",
+            "name": "Médias"
+          }
+        ],
+        "other": {
+          "name": "Autres secteurs"
+        }
+      },
+      "work": {
+        "title": "Réalisations choisies",
+        "count": "Projets",
+        "link": "Voir nos réalisations",
+        "items": [
+          {
+            "title": "YamoVite",
+            "category": "Plateforme de restauration · produit TSGP",
+            "description": "Les clients scannent un code QR à leur table pour commander ou appeler un serveur. Le restaurant continue de prendre les commandes sans internet.",
+            "outcome": "En cours de développement"
+          },
+          {
+            "title": "Système de vente et de stock",
+            "category": "Commerce · Hors ligne d’abord",
+            "description": "Une vue unique du stock, des ventes, des transferts et du crédit client entre un entrepôt et trois boutiques.",
+            "outcome": "En cours de développement"
+          },
+          {
+            "title": "Boutique en ligne de pièces auto",
+            "category": "E-commerce · Automobile",
+            "description": "Un catalogue en ligne de pièces et moteurs neufs et d’occasion, avec commandes, rendez-vous à l’atelier et alertes WhatsApp.",
+            "outcome": "En cours de développement"
+          }
+        ]
+      },
+      "why": {
+        "title": "Pourquoi TSGP",
+        "items": [
+          {
+            "title": "Fiabilité",
+            "text": "Nous testons nos logiciels avant que vous en dépendiez."
+          },
+          {
+            "title": "Sécurité",
+            "text": "La protection de vos données fait partie de la conception dès le premier jour."
+          },
+          {
+            "title": "Hors ligne d’abord",
+            "text": "Nous pouvons créer des outils qui continuent de fonctionner sans internet."
+          },
+          {
+            "title": "Ancrage local",
+            "text": "Nous concevons pour la manière dont les entreprises travaillent au Cameroun."
+          }
+        ]
+      },
+      "contact": {
+        "title": "Apportez-nous un problème. Voyons ensemble ce que vaut sa résolution.",
+        "button": "Contactez-nous"
+      }
+    },
     hero: {
-      title: 'TECH FOR SOLUTIONS',
-      subtitle: 'General Solution Corporation',
-      description:
-        'Nous trouvons et déployons des solutions logicielles sécurisées pour faciliter le travail et améliorer la performance des services des entreprises, pour un Cameroun meilleur.',
-      primaryCta: 'Commencer',
-      secondaryCta: 'Nos services',
+      title: 'Une technologie conçue pour la manière dont les entreprises devraient fonctionner.',
+      subtitle: 'CONSEIL · VENTURES · TECHNOLOGIE',
+      description: 'Nous concevons et livrons des logiciels fiables, des systèmes numériques et des solutions technologiques qui aident les organisations à mieux fonctionner, à s’adapter plus vite et à grandir en toute confiance.',
+      primaryCta: 'Découvrir notre offre',
+      secondaryCta: 'Parler d’un projet',
     },
     about: {
       label: 'À propos de nous',
@@ -530,6 +767,7 @@ export const translations = {
           category: 'Développement web',
           description:
             'Un site web complet pour un centre de formation professionnelle spécialisé en technologies, électricité et solaire.',
+          outcome: 'Livré dans les délais.',
         },
       ],
     },

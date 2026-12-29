@@ -1,0 +1,148 @@
+/* What we do: framed photo on the left, one sideways-scrolling card on the right */
+.offer {
+  padding: 5rem 1.5rem;
+  background: #f7f5f2;
+  color: #1a1a1a;
+}
+
+.offer__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  align-items: center;
+  gap: 4.5rem;
+}
+
+.offer__media {
+  position: relative;
+}
+
+/* Orange frame shifted down and to the left of the photo */
+.offer__media::before {
+  content: '';
+  position: absolute;
+  inset: 3rem 6rem -0.75rem -0.75rem;
+  border: 3px solid #f5a623;
+}
+
+.offer__media img {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 6 / 7;
+  object-fit: cover;
+}
+
+.offer h2 {
+  margin: 0 0 1.25rem;
+  color: #3a3a3a;
+  font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+}
+
+.offer h2::after {
+  content: ' \2014';
+  color: #f5a623;
+}
+
+.offer__tabs {
+  display: flex;
+  gap: 1.75rem;
+  border-bottom: 1px solid #dddddd;
+}
+
+.offer__tabs button {
+  padding: 0.6rem 0;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  color: #666666;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.offer__tabs button[aria-pressed='true'] {
+  color: #1a1a1a;
+  border-bottom-color: #f5a623;
+}
+
+.offer__track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none; /* the tabs replace the scrollbar; swiping still works */
+}
+
+.offer__track::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .offer__track {
+    scroll-behavior: smooth;
+  }
+}
+
+.offer__slide {
+  flex: 0 0 100%;
+  box-sizing: border-box;
+  padding: 1.5rem 0.25rem;
+  scroll-snap-align: start;
+  text-align: left;
+}
+
+.offer__slide h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.offer__slide p {
+  margin: 0 0 1.25rem;
+  line-height: 1.7;
+}
+
+.offer__slide ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.75rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.offer__slide li {
+  padding-left: 0.75rem;
+  border-left: 3px solid #f5a623;
+  line-height: 1.4;
+}
+
+.offer__button {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.8rem 1.75rem;
+  border-left: 5px solid #f5a623;
+  background: #3a3a3a;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.offer__button:hover {
+  background: #1a1a1a;
+}
+
+@media (max-width: 800px) {
+  .offer {
+    padding: 3.5rem 1.5rem;
+  }
+
+  .offer__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+  }
+
+  .offer__media img {
+    aspect-ratio: 4 / 3;
+  }
+}

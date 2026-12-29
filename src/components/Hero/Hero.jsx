@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { motion as Motion } from 'framer-motion'
+import { Link } from 'react-router'
 import { useLanguage } from '../../i18n/LanguageContext'
 import './Hero.css'
 
@@ -50,17 +51,9 @@ const Hero = () => {
     }
   }
 
-  const buttonVariants = {
-    hover: {
-      scale: 1.05,
-      transition: {
-        duration: 0.3,
-        ease: 'easeInOut'
-      }
-    },
-    tap: {
-      scale: 0.98
-    }
+  const buttonMotion = {
+    whileHover: { scale: 1.05 },
+    whileTap: { scale: 0.98 },
   }
 
   return (
@@ -88,7 +81,6 @@ const Hero = () => {
           variants={itemVariants}
         >
           {t.hero.title}
-          <span className="hero-subtitle-inline">{t.hero.subtitle}</span>
         </Motion.h1>
 
         <Motion.p
@@ -102,29 +94,25 @@ const Hero = () => {
           className="hero-cta-group"
           variants={itemVariants}
         >
-          <Motion.a
-            href="#contact"
-            className="hero-btn hero-btn-primary"
-            variants={buttonVariants}
-            whileHover="hover"
-            whileTap="tap"
-          >
-            <span>{t.hero.primaryCta}</span>
-            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-              <path d="M7.5 4.16669L13.3333 10L7.5 15.8334" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-            </svg>
-          </Motion.a>
+          <Motion.div {...buttonMotion}>
+            <Link to="/what-we-do" className="hero-btn hero-btn-primary">
+              <span>{t.hero.primaryCta}</span>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M7.5 4.16669L13.3333 10L7.5 15.8334" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </Link>
+          </Motion.div>
 
-          <Motion.a
-            href="#services"
-            className="hero-btn hero-btn-secondary"
-            variants={buttonVariants}
-            whileHover="hover"
-            whileTap="tap"
-          >
-            {t.hero.secondaryCta}
-          </Motion.a>
+          <Motion.div {...buttonMotion}>
+            <Link to="/contact-us" className="hero-btn hero-btn-secondary">
+              {t.hero.secondaryCta}
+            </Link>
+          </Motion.div>
         </Motion.div>
+
+        <Motion.p className="hero-tagline" variants={itemVariants}>
+          {t.hero.subtitle}
+        </Motion.p>
       </Motion.div>
     </section>
   )

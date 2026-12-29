@@ -1,0 +1,162 @@
+.home-section {
+  padding: 4rem 1.5rem;
+  color: #1a1a1a;
+}
+
+.home-section--light {
+  background: #ffffff;
+}
+
+.home-section--grey {
+  background: #f5f5f5;
+}
+
+.home-section__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.home-section h2 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  color: inherit;
+}
+
+.home-lead {
+  max-width: 680px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.home-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.home-card {
+  flex: 1 1 230px;
+  max-width: 440px;
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-top: 3px solid #f5a623;
+  border-radius: 4px;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.home-card h3 {
+  margin: 0 0 0.5rem;
+  color: #1a1a1a;
+}
+
+.home-card p {
+  margin: 0;
+}
+
+.home-section__link {
+  display: inline-block;
+  margin-top: 1.75rem;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid #f5a623;
+}
+
+
+/* Introduction: text on the left, drawing on the right */
+.home-intro {
+  padding: 4rem 1.5rem;
+  background: linear-gradient(180deg, #f4f4f4, #ffffff);
+  color: #1a1a1a;
+}
+
+.home-intro__inner {
+  max-width: 1165px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.home-intro__text {
+  flex: 1 1 300px;
+}
+
+.home-intro h2 {
+  margin: 0 0 1.25rem;
+  color: #3a3a3a;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+}
+
+.home-intro p {
+  margin: 0 0 1.75rem;
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+
+.home-intro__link {
+  color: #3a3a3a;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid #f5a623;
+}
+
+.home-intro__art {
+  flex: 1.3 1 320px;
+}
+
+.home-intro__art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Closing invitation: statement on the left, button on the right */
+.home-invite {
+  padding: 4rem 1.5rem;
+  background: #3a3a3a;
+  color: #ffffff;
+}
+
+.home-invite__inner {
+  max-width: 1165px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.home-invite h2 {
+  flex: 1 1 320px;
+  max-width: 760px;
+  margin: 0;
+  color: inherit;
+  font-size: clamp(1.6rem, 3.2vw, 2.5rem);
+  line-height: 1.2;
+}
+
+.home-invite__button {
+  padding: 1.1rem 2rem;
+  background: #f5a623;
+  color: #1a1a1a;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home-invite__button:hover {
+  background: #ffffff;
+}
+
+/* Wide screens: four cards read better as two rows of two */
+@media (min-width: 700px) {
+  .home-grid .home-card {
+    flex-basis: 40%;
+  }
+}
