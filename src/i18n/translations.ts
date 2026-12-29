@@ -149,6 +149,33 @@ export const translations = {
         "button": "Get in touch"
       }
     },
+    whatWeDoPage: {
+      "title": "Two ways we create value",
+      "intro": "We solve problems for organizations, and we build products of our own.",
+      "included": "What’s included",
+      "example": "One of our ventures",
+      "process": {
+        "title": "How we work",
+        "steps": [
+          {
+            "title": "Understand",
+            "text": "We listen and study how your work is done today."
+          },
+          {
+            "title": "Design",
+            "text": "We agree on the solution, scope and budget before building."
+          },
+          {
+            "title": "Build",
+            "text": "We deliver in stages, so you can check progress and react early."
+          },
+          {
+            "title": "Support",
+            "text": "We help you launch, then keep the solution working."
+          }
+        ]
+      }
+    },
     hero: {
       title: 'Engineering technology for the way businesses should operate.',
       subtitle: 'CONSULTING · VENTURES · TECHNOLOGY',
@@ -582,6 +609,33 @@ export const translations = {
       "contact": {
         "title": "Apportez-nous un problème. Voyons ensemble ce que vaut sa résolution.",
         "button": "Contactez-nous"
+      }
+    },
+    whatWeDoPage: {
+      "title": "Deux façons de créer de la valeur",
+      "intro": "Nous résolvons les problèmes des organisations et nous créons nos propres produits.",
+      "included": "Ce qui est inclus",
+      "example": "L’une de nos ventures",
+      "process": {
+        "title": "Notre méthode",
+        "steps": [
+          {
+            "title": "Comprendre",
+            "text": "Nous écoutons et étudions votre façon de travailler."
+          },
+          {
+            "title": "Concevoir",
+            "text": "Nous convenons de la solution, du périmètre et du budget avant de développer."
+          },
+          {
+            "title": "Développer",
+            "text": "Nous livrons par étapes, pour que vous puissiez suivre et réagir tôt."
+          },
+          {
+            "title": "Accompagner",
+            "text": "Nous vous aidons au lancement, puis maintenons la solution."
+          }
+        ]
       }
     },
     hero: {

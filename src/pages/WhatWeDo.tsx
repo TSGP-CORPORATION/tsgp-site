@@ -1,10 +1,13 @@
-import Services from '../components/Services/Services'
-import CTA from '../components/CTA/CTA'
+import { PageIntro, Consulting, Ventures, Process } from '../components/WhatWeDo/WhatWeDoSections.js'
+import { ContactInvite } from '../components/Home/HomeSections.js'
 
 const WhatWeDo = () => (
   <>
-    <Services />
-    <CTA />
+    <PageIntro />
+    <Consulting />
+    <Ventures />
+    <Process />
+    <ContactInvite />
   </>
 )
 
