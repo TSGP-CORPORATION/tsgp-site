@@ -42,7 +42,7 @@ const NavBar = () => {
     <>
       <header className="nav-bar">
         <Link to="/" className="logo-container" aria-label={t.nav.links.home} onClick={closeMenu}>
-          <img src="/53c0d178-b698-4c51-bc93-229132f6fc51 - Modifié.png" alt="" />
+          <img src="/logo-header.png" alt="" />
         </Link>
 
         <button
