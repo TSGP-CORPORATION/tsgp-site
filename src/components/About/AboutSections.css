@@ -1,0 +1,275 @@
+/* About us page */
+.about-photo {
+  background-color: #dddddd;
+  background-position: center;
+  background-size: cover;
+  border-radius: 6px;
+}
+
+.about-hello {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 620px;
+  padding-left: 6rem;
+  background: #f3f3f3;
+  color: #1a1a1a;
+  text-align: left;
+}
+
+/* Vertical label with a thin line, at the left edge */
+.about-hello__side {
+  position: absolute;
+  top: 3rem;
+  bottom: 3rem;
+  left: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0;
+  color: #777777;
+  font-size: 0.8rem;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.about-hello__side::before {
+  content: '';
+  flex: 1;
+  width: 1px;
+  background: #cccccc;
+}
+
+.about-hello__text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 3rem 1.5rem 3rem 0;
+}
+
+.about-hello__stats {
+  display: flex;
+  gap: 2rem;
+  margin: 0 0 2rem;
+}
+
+/* Number above its label */
+.about-hello__stats div {
+  display: flex;
+  flex-direction: column-reverse;
+  max-width: 150px;
+}
+
+.about-hello__stats dd {
+  margin: 0;
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.about-hello__stats dt {
+  margin-top: 0.4rem;
+  color: #666666;
+  font-size: 0.8rem;
+}
+
+.about-hello h1 {
+  margin: 0;
+  color: #1a1a1a;
+  font-family: var(--font-header);
+  font-size: clamp(4.5rem, 12vw, 10rem);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.about-hello__text > p {
+  max-width: 420px;
+  line-height: 1.7;
+}
+
+.about-hello__text a {
+  margin-top: 2rem;
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+.about-hello__photo {
+  border-radius: 0;
+}
+
+.about-who {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3rem;
+  scroll-margin-top: 83px;
+  color: #1a1a1a;
+  text-align: left;
+  line-height: 1.7;
+}
+
+.about-who h2,
+.about-section h2 {
+  margin: 0 0 1rem;
+  color: #1a1a1a;
+  font-family: var(--font-header);
+  font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+}
+
+.about-who__card {
+  padding: 1.5rem;
+  border: 1px solid #eeeeee;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+.about-who__card strong {
+  color: #f5a623;
+  font-size: 3.5rem;
+  line-height: 1.1;
+}
+
+.about-who__card-photo {
+  height: 220px;
+}
+
+.about-who__small-photo {
+  width: 140px;
+  height: 120px;
+  margin-left: auto;
+}
+
+.about-who ul {
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-who li {
+  margin-bottom: 1.25rem;
+  padding-left: 1rem;
+  border-left: 3px solid #f5a623;
+}
+
+.about-section {
+  padding: 5rem 1.5rem;
+  background: #ffffff;
+  color: #1a1a1a;
+  text-align: left;
+  line-height: 1.7;
+}
+
+.about-section--grey {
+  background: #f5f5f5;
+}
+
+.about-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.about-purpose {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.about-purpose article {
+  padding: 2.5rem;
+  background: #3a3a3a;
+  border-top: 4px solid #f5a623;
+  color: #ffffff;
+  font-size: 1.15rem;
+}
+
+.about-purpose h2 {
+  color: #ffffff;
+}
+
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-values li {
+  padding: 1.5rem;
+  background: #ffffff;
+  border-bottom: 3px solid #f5a623;
+}
+
+.about-values h3 {
+  margin: 0 0 0.5rem;
+  color: #1a1a1a;
+}
+
+.about-values p {
+  margin: 0;
+}
+
+.about-team-photo {
+  aspect-ratio: 16 / 9;
+  margin: 1.5rem 0 4rem;
+}
+
+.about-leaders {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.about-leaders figure {
+  flex: 0 1 320px;
+  margin: 0;
+}
+
+.about-leader-photo {
+  aspect-ratio: 4 / 5;
+}
+
+.about-leaders figcaption strong,
+.about-leaders figcaption span {
+  display: block;
+}
+
+.about-leaders figcaption strong {
+  margin-top: 0.75rem;
+  font-size: 1.15rem;
+}
+
+.about-leaders figcaption span {
+  color: #666666;
+}
+
+@media (max-width: 800px) {
+  .about-hello {
+    grid-template-columns: minmax(0, 1fr);
+    padding-left: 0;
+  }
+
+  .about-hello__side {
+    display: none;
+  }
+
+  .about-hello__text {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .about-hello__photo {
+    min-height: 320px;
+  }
+
+  .about-who {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 3.5rem 1.5rem;
+  }
+
+  .about-who__small-photo {
+    margin-left: 0;
+  }
+}

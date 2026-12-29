@@ -32,9 +32,9 @@ const NavBar = () => {
 
   // Prevent the page from scrolling behind the open menu
   useEffect(() => {
-    document.body.style.overflow = isMenuOpen ? 'hidden' : ''
+    document.documentElement.style.overflow = isMenuOpen ? 'hidden' : ''
     return () => {
-      document.body.style.overflow = ''
+      document.documentElement.style.overflow = ''
     }
   }, [isMenuOpen])
 

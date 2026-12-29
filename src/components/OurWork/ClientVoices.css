@@ -1,0 +1,145 @@
+/* Testimonials: centred heading, then a panel with stacked quote cards */
+.voices {
+  padding: 5rem 1.5rem;
+  background: #f5f5f5;
+  color: #1a1a1a;
+}
+
+.voices__header {
+  max-width: 640px;
+  margin: 0 auto 3rem;
+  text-align: center;
+  line-height: 1.7;
+}
+
+.voices h2 {
+  margin: 0 0 1rem;
+  color: #1a1a1a;
+  font-family: var(--font-header);
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  line-height: 1.15;
+}
+
+.voices__button {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  background: #3a3a3a;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.voices__panel {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  border: 1px solid #e2e2e2;
+  /* faint dotted texture */
+  background: radial-gradient(#dddddd 1px, transparent 1px) 0 0 / 12px 12px, #fafafa;
+  text-align: left;
+}
+
+.voices__summary {
+  align-self: stretch;
+  padding: 3rem;
+  border-right: 1px solid #e2e2e2;
+  background: #fafafa;
+}
+
+.voices__label {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid #dddddd;
+  border-left: 3px solid #f5a623;
+  background: #ffffff;
+  font-size: 0.8rem;
+}
+
+.voices h3 {
+  margin: 1.25rem 0 0;
+  color: #1a1a1a;
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  line-height: 1.25;
+}
+
+.voices__cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 3rem 2.5rem;
+  list-style: none;
+}
+
+.voices__cards figure {
+  margin: 0;
+  padding: 1.75rem;
+  border: 1px solid #eeeeee;
+  background: #ffffff;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* Cards lean slightly, alternating sides */
+.voices__cards li:nth-child(odd) figure {
+  transform: rotate(1.5deg);
+}
+
+.voices__cards li:nth-child(even) figure {
+  transform: rotate(-1.5deg);
+}
+
+.voices blockquote {
+  margin: 0 0 1.5rem;
+  line-height: 1.8;
+}
+
+.voices figcaption {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.voices__avatar {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #f5a623;
+  font-weight: 700;
+}
+
+.voices figcaption strong,
+.voices figcaption small {
+  display: block;
+}
+
+.voices figcaption small {
+  color: #666666;
+}
+
+@media (max-width: 800px) {
+  .voices {
+    padding: 3.5rem 1.25rem;
+  }
+
+  .voices__panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .voices__summary {
+    padding: 2rem 1.5rem;
+    border-right: 0;
+    border-bottom: 1px solid #e2e2e2;
+  }
+
+  .voices__cards {
+    padding: 2rem 1.25rem;
+  }
+}

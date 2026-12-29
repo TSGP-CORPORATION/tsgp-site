@@ -1,4 +1,5 @@
 import { useLanguage } from '../../i18n/LanguageContext'
+import PageHero from '../PageHero/PageHero'
 import './WhatWeDoSections.css'
 
 // Change this to the photo you want (file in the public folder)
@@ -7,19 +8,15 @@ const INTRO_PHOTO = '/what-we-do-1.jpeg'
 export const PageIntro = () => {
   const { t } = useLanguage()
   const { title, intro } = t.whatWeDoPage
+  const { title: eyebrow, branches } = t.home.whatWeDo
 
   return (
-    <header className="wwd-intro" style={{ backgroundImage: `url("${INTRO_PHOTO}")` }}>
-      <div className="wwd-inner">
-        <p className="wwd-eyebrow">{t.home.whatWeDo.title}</p>
-        <h1>{title}</h1>
-        <p className="wwd-lead">{intro}</p>
-        <nav className="wwd-jump">
-          <a href="#consulting">{t.home.whatWeDo.branches[0].name} ↓</a>
-          <a href="#ventures">{t.home.whatWeDo.branches[1].name} ↓</a>
-        </nav>
-      </div>
-    </header>
+    <PageHero photo={INTRO_PHOTO} eyebrow={eyebrow} title={title} intro={intro}>
+      <nav className="wwd-jump">
+        <a href="#consulting">{branches[0].name} ↓</a>
+        <a href="#ventures">{branches[1].name} ↓</a>
+      </nav>
+    </PageHero>
   )
 }
 

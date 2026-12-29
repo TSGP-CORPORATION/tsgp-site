@@ -1,34 +1,8 @@
 /* What we do page */
-.wwd-intro,
 .wwd-section {
   padding: 4.5rem 1.5rem;
   text-align: left;
   color: #1a1a1a;
-}
-
-.wwd-intro {
-  position: relative;
-  isolation: isolate;
-  display: flex;
-  align-items: center;
-  min-height: 440px;
-  background-color: #3a3a3a; /* shown if the photo is missing */
-  background-position: center 30%;
-  background-size: cover;
-  color: #ffffff;
-}
-
-/* Shade over the photo so the text stays readable */
-.wwd-intro::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(90deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.6) 60%, rgba(0, 0, 0, 0.35));
-}
-
-.wwd-intro .wwd-inner {
-  width: 100%;
 }
 
 .wwd-section {
@@ -59,13 +33,6 @@
   text-transform: uppercase;
 }
 
-.wwd-intro h1 {
-  margin: 0 0 1rem;
-  color: inherit;
-  font-size: clamp(2rem, 5vw, 3.25rem);
-  line-height: 1.15;
-}
-
 .wwd-section h2 {
   margin: 0 0 1rem;
   color: inherit;
@@ -76,26 +43,6 @@
   max-width: 640px;
   margin: 0;
   line-height: 1.7;
-}
-
-.wwd-jump {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: 2rem;
-}
-
-.wwd-jump a {
-  padding: 0.75rem 1.5rem;
-  border: 2px solid #f5a623;
-  color: #ffffff;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.wwd-jump a:hover {
-  background: #f5a623;
-  color: #1a1a1a;
 }
 
 .wwd-services {
@@ -192,64 +139,32 @@
   color: #ffffff;
   font-size: 1.5rem;
 }
+.wwd-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
 
-/* Intro type matches the home hero (same variables as Hero.css) */
-.wwd-intro h1 {
+.wwd-jump a {
   font-family: var(--font-header);
-  font-size: clamp(var(--text-2xl), 8vw, var(--text-5xl));
-  font-weight: var(--weight-bold);
-  line-height: 1.1;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-.wwd-intro .wwd-lead {
-  max-width: 800px;
-  font-family: var(--font-body);
-  font-size: var(--text-base);
-  font-weight: var(--weight-regular);
-  line-height: 1.8;
-  color: rgba(255, 255, 255, 0.95);
-}
-
-.wwd-intro .wwd-eyebrow,
-.wwd-intro .wwd-jump a {
-  font-family: var(--font-header);
-}
-
-.wwd-intro .wwd-jump a {
   font-size: var(--text-lg);
   font-weight: var(--weight-semibold);
   letter-spacing: 0.5px;
   text-transform: uppercase;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #f5a623;
+  color: #ffffff;
+  text-decoration: none;
 }
 
-@media (max-width: 1024px) {
-  .wwd-intro h1 {
-    font-size: var(--text-4xl);
-  }
+.wwd-jump a:hover {
+  background: #f5a623;
+  color: #1a1a1a;
 }
 
 @media (max-width: 768px) {
-  .wwd-intro h1 {
-    font-size: var(--text-3xl);
-  }
-
-  .wwd-intro .wwd-lead {
-    font-size: var(--text-sm);
-  }
-
-  .wwd-intro .wwd-jump a {
+  .wwd-jump a {
     font-size: var(--text-base);
-  }
-}
-
-@media (max-width: 480px) {
-  .wwd-intro h1 {
-    font-size: var(--text-2xl);
-  }
-
-  .wwd-intro .wwd-lead {
-    font-size: var(--text-xs);
   }
 }

@@ -1,10 +1,13 @@
-import About from '../components/About/About'
-import CTA from '../components/CTA/CTA'
+import { Greeting, WhoWeAre, Purpose, Team } from '../components/About/AboutSections'
+import { ContactInvite } from '../components/Home/HomeSections'
 
 const AboutUs = () => (
   <>
-    <About />
-    <CTA />
+    <Greeting />
+    <WhoWeAre />
+    <Purpose />
+    <Team />
+    <ContactInvite />
   </>
 )
 

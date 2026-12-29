@@ -26,10 +26,6 @@ export const translations = {
       quote: 'Get a Quote',
       languageLabel: 'Language',
     },
-    insights: {
-      title: 'Insights',
-      text: 'Our articles are coming soon.',
-    },
     home: {
       "intro": {
         "title": "Who we are",
@@ -173,6 +169,134 @@ export const translations = {
             "title": "Support",
             "text": "We help you launch, then keep the solution working."
           }
+        ]
+      }
+    },
+    industriesPage: {
+      "title": "Built around how your sector works",
+      "intro": "Pick your industry to see how we can help.",
+      "seeWork": "See our work",
+      "discuss": "Discuss your project",
+      "texts": {
+        "retail": "Shops and distributors need to know what is in stock, what was sold and who still owes money. We build tools that show this across every location, even when the internet is down.",
+        "hospitality": "Restaurants need orders to reach the team quickly and correctly. We build ordering and service tools that keep working during an outage.",
+        "education": "Schools and training centres need to be found and to share information clearly. We build websites and digital tools for enrolment and administration.",
+        "construction": "Construction teams need to follow projects, materials and people. We build tools that keep this information in one place.",
+        "media": "Media organizations need to publish reliably and reach readers on their phones. We build publishing platforms that are simple to manage."
+      }
+    },
+    ourWorkPage: {
+      "heading": "Your problems, solved.",
+      "text": "Each project starts with a real need. Here is what we have delivered and what we are building now.",
+      "button": "Our services",
+      "label": "See all projects",
+      "title": "Discover our projects",
+      "note": "Delivered work and products in progress, across the sectors we serve.",
+      "filters": {
+        "all": "All",
+        "education": "Education",
+        "hospitality": "Hospitality",
+        "retail": "Retail",
+        "automotive": "Automotive"
+      },
+      "discuss": "Discuss a similar project"
+    },
+    insightsPage: {
+      "title": "Ideas on how business technology should work",
+      "intro": "Articles and technical perspectives from our engineering work.",
+      "series": "Engineering insights",
+      "read": "Read the article",
+      "back": "All insights"
+    },
+    aboutPage: {
+      "side": "Yaoundé, Cameroon",
+      "hello": "Hello",
+      "subtitle": "— We are TSGP, a team that builds technology for real business needs.",
+      "scroll": "Scroll down",
+      "statProjects": "Projects delivered or in progress",
+      "statBranches": "Branches: Consulting and Ventures",
+      "title": "About us",
+      "text": "TSGP General Solutions Corporation turns everyday business problems into software that is secure, reliable and simple to use.",
+      "cardLabel": "Projects, each starting from a real need",
+      "points": [
+        "We study how you work before we propose a solution.",
+        "We design for local realities, including unstable internet."
+      ],
+      "mission": {
+        "title": "Our mission",
+        "text": "To give organizations reliable technology that helps them work better and grow with confidence."
+      },
+      "vision": {
+        "title": "Our vision",
+        "text": "A Cameroon, and an Africa, where businesses run on dependable technology built for their reality."
+      },
+      "valuesTitle": "Our values",
+      "values": [
+        {
+          "title": "Reliability",
+          "text": "We build things people can depend on."
+        },
+        {
+          "title": "Security",
+          "text": "We protect the data entrusted to us."
+        },
+        {
+          "title": "Simplicity",
+          "text": "Good tools are easy to understand."
+        },
+        {
+          "title": "Honesty",
+          "text": "We say what we can do, and what we cannot."
+        }
+      ],
+      "teamTitle": "Our team",
+      "teamText": "The people behind the work.",
+      "leadersTitle": "Leadership"
+    },
+    contactPage: {
+      "title": "Let’s talk about your project",
+      "intro": "Choose the kind of inquiry, then tell us a little about you.",
+      "choose": "What is your inquiry about?",
+      "types": {
+        "consulting": {
+          "name": "Consulting",
+          "text": "A problem you want solved for your organization."
+        },
+        "product": {
+          "name": "Product",
+          "text": "Questions about one of our products."
+        },
+        "partnership": {
+          "name": "Partnership",
+          "text": "Working or building something together."
+        },
+        "general": {
+          "name": "General",
+          "text": "Anything else."
+        }
+      },
+      "organization": "Organization",
+      "optional": "optional",
+      "name": "Full name",
+      "sendEmail": "Send by email",
+      "sendWhatsapp": "Send on WhatsApp",
+      "hint": "Your email app or WhatsApp opens with your message ready. Press send there.",
+      "interests": {
+        "product": [
+          "YamoVite",
+          "Retail and inventory system",
+          "Another product"
+        ],
+        "partnership": [
+          "Technology partnership",
+          "Business partnership",
+          "Venture idea",
+          "Other"
+        ],
+        "general": [
+          "Question about TSGP",
+          "Careers",
+          "Other"
         ]
       }
     },
@@ -364,6 +488,7 @@ export const translations = {
       ],
     },
     testimonials: {
+      heading: 'What clients are saying',
       label: 'Testimonials',
       titleLine1: 'Built On Trust, Proven',
       titleLine2: 'By Results',
@@ -487,10 +612,6 @@ export const translations = {
       },
       quote: 'Demander un devis',
       languageLabel: 'Langue',
-    },
-    insights: {
-      title: 'Actualités',
-      text: 'Nos articles arrivent bientôt.',
     },
     home: {
       "intro": {
@@ -635,6 +756,134 @@ export const translations = {
             "title": "Accompagner",
             "text": "Nous vous aidons au lancement, puis maintenons la solution."
           }
+        ]
+      }
+    },
+    industriesPage: {
+      "title": "Pensé pour la façon dont votre secteur travaille",
+      "intro": "Choisissez votre secteur pour voir comment nous pouvons vous aider.",
+      "seeWork": "Voir nos réalisations",
+      "discuss": "Parler de votre projet",
+      "texts": {
+        "retail": "Les commerces et distributeurs doivent savoir ce qui est en stock, ce qui a été vendu et qui doit encore de l’argent. Nous créons des outils qui le montrent sur tous les sites, même sans internet.",
+        "hospitality": "Les restaurants ont besoin que les commandes arrivent vite et sans erreur à l’équipe. Nous créons des outils de commande et de service qui fonctionnent pendant les coupures.",
+        "education": "Les écoles et centres de formation doivent être trouvés et informer clairement. Nous créons des sites et des outils numériques pour les inscriptions et l’administration.",
+        "construction": "Les équipes du bâtiment doivent suivre les chantiers, les matériaux et les personnes. Nous créons des outils qui réunissent ces informations.",
+        "media": "Les médias doivent publier de façon fiable et toucher leurs lecteurs sur téléphone. Nous créons des plateformes de publication simples à gérer."
+      }
+    },
+    ourWorkPage: {
+      "heading": "Vos problèmes, résolus.",
+      "text": "Chaque projet part d’un besoin réel. Voici ce que nous avons livré et ce que nous construisons.",
+      "button": "Nos services",
+      "label": "Tous les projets",
+      "title": "Découvrez nos projets",
+      "note": "Des projets livrés et des produits en cours, dans les secteurs que nous servons.",
+      "filters": {
+        "all": "Tous",
+        "education": "Éducation",
+        "hospitality": "Restauration",
+        "retail": "Commerce",
+        "automotive": "Automobile"
+      },
+      "discuss": "Parler d’un projet similaire"
+    },
+    insightsPage: {
+      "title": "Nos idées sur la technologie d’entreprise",
+      "intro": "Articles et analyses techniques issus de notre travail d’ingénierie.",
+      "series": "Cahiers d’ingénierie",
+      "read": "Lire l’article",
+      "back": "Tous les articles"
+    },
+    aboutPage: {
+      "side": "Yaoundé, Cameroun",
+      "hello": "Bonjour",
+      "subtitle": "— Nous sommes TSGP, une équipe qui crée des technologies pour les vrais besoins des entreprises.",
+      "scroll": "Défiler",
+      "statProjects": "Projets livrés ou en cours",
+      "statBranches": "Branches : Conseil et Ventures",
+      "title": "À propos",
+      "text": "TSGP General Solutions Corporation transforme les problèmes quotidiens des entreprises en logiciels sécurisés, fiables et simples à utiliser.",
+      "cardLabel": "Projets, chacun né d’un besoin réel",
+      "points": [
+        "Nous étudions votre façon de travailler avant de proposer une solution.",
+        "Nous concevons pour les réalités locales, y compris un internet instable."
+      ],
+      "mission": {
+        "title": "Notre mission",
+        "text": "Donner aux organisations une technologie fiable qui les aide à mieux travailler et à grandir en confiance."
+      },
+      "vision": {
+        "title": "Notre vision",
+        "text": "Un Cameroun, et une Afrique, où les entreprises s’appuient sur une technologie solide, pensée pour leur réalité."
+      },
+      "valuesTitle": "Nos valeurs",
+      "values": [
+        {
+          "title": "Fiabilité",
+          "text": "Nous créons des outils sur lesquels on peut compter."
+        },
+        {
+          "title": "Sécurité",
+          "text": "Nous protégeons les données qu’on nous confie."
+        },
+        {
+          "title": "Simplicité",
+          "text": "Un bon outil se comprend facilement."
+        },
+        {
+          "title": "Honnêteté",
+          "text": "Nous disons ce que nous pouvons faire, et ce que nous ne pouvons pas."
+        }
+      ],
+      "teamTitle": "Notre équipe",
+      "teamText": "Les personnes derrière le travail.",
+      "leadersTitle": "Direction"
+    },
+    contactPage: {
+      "title": "Parlons de votre projet",
+      "intro": "Choisissez le type de demande, puis présentez-vous en quelques mots.",
+      "choose": "Quel est l’objet de votre demande ?",
+      "types": {
+        "consulting": {
+          "name": "Conseil",
+          "text": "Un problème à résoudre pour votre organisation."
+        },
+        "product": {
+          "name": "Produit",
+          "text": "Des questions sur l’un de nos produits."
+        },
+        "partnership": {
+          "name": "Partenariat",
+          "text": "Travailler ou construire ensemble."
+        },
+        "general": {
+          "name": "Général",
+          "text": "Tout autre sujet."
+        }
+      },
+      "organization": "Organisation",
+      "optional": "facultatif",
+      "name": "Nom complet",
+      "sendEmail": "Envoyer par email",
+      "sendWhatsapp": "Envoyer sur WhatsApp",
+      "hint": "Votre messagerie ou WhatsApp s’ouvre avec votre message prêt. Appuyez sur envoyer.",
+      "interests": {
+        "product": [
+          "YamoVite",
+          "Système de vente et de stock",
+          "Un autre produit"
+        ],
+        "partnership": [
+          "Partenariat technologique",
+          "Partenariat commercial",
+          "Idée de venture",
+          "Autre"
+        ],
+        "general": [
+          "Question sur TSGP",
+          "Carrières",
+          "Autre"
         ]
       }
     },
@@ -826,6 +1075,7 @@ export const translations = {
       ],
     },
     testimonials: {
+      heading: 'La parole à nos clients',
       label: 'Témoignages',
       titleLine1: 'Fondé sur la confiance, prouvé',
       titleLine2: 'par les résultats',

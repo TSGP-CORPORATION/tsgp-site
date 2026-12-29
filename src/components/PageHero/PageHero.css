@@ -1,0 +1,104 @@
+/* Inner page introduction. Type matches the home hero (same variables as Hero.css) */
+.page-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 440px;
+  padding: 4.5rem 1.5rem;
+  background-color: #3a3a3a; /* shown if the photo is missing */
+  background-position: center 30%;
+  background-size: cover;
+  color: #ffffff;
+  text-align: left;
+}
+
+/* Shade over the photo so the text stays readable */
+.page-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.6) 60%, rgba(0, 0, 0, 0.35));
+}
+
+.page-hero__inner {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.page-hero__eyebrow {
+  margin: 0 0 0.75rem;
+  color: #f5a623;
+  font-family: var(--font-header);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.page-hero h1 {
+  margin: 0 0 1rem;
+  color: #ffffff;
+  font-family: var(--font-header);
+  font-size: clamp(var(--text-2xl), 8vw, var(--text-5xl));
+  font-weight: var(--weight-bold);
+  line-height: 1.1;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.page-hero__intro {
+  max-width: 800px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.95);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.8;
+}
+
+@media (max-width: 1024px) {
+  .page-hero h1 {
+    font-size: var(--text-4xl);
+  }
+}
+
+@media (max-width: 768px) {
+  .page-hero h1 {
+    font-size: var(--text-3xl);
+  }
+
+  .page-hero__intro {
+    font-size: var(--text-sm);
+  }
+}
+
+@media (max-width: 480px) {
+  .page-hero h1 {
+    font-size: var(--text-2xl);
+  }
+
+  .page-hero__intro {
+    font-size: var(--text-xs);
+  }
+}
+
+.page-hero__button {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #f5a623;
+  color: #ffffff;
+  font-family: var(--font-header);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.page-hero__button:hover {
+  background: #f5a623;
+  color: #1a1a1a;
+}

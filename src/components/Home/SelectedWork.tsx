@@ -1,26 +1,18 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
 import { useLanguage } from '../../i18n/LanguageContext'
+import { useProjects } from '../../data/useProjects'
 import './SelectedWork.css'
-
-// One picture per project, in the same order as the projects. Files go in public/work/
-const IMAGES = [
-  '/work/new-world.jpg',
-  '/work/yamovite.jpg',
-  '/work/retail.jpg',
-  '/work/auto-parts.jpg',
-]
 
 const SelectedWork = () => {
   const { t } = useLanguage()
-  const { title, count, link, items } = t.home.work
+  const { title, count, link } = t.home.work
   const [active, setActive] = useState(0)
   const [missing, setMissing] = useState<string[]>([])
 
-  // Delivered projects first, then the ones still being built
-  const projects = [...t.projects.items, ...items]
-  const image = IMAGES[active]
-  const hasImage = image !== undefined && !missing.includes(image)
+  const projects = useProjects()
+  const { image } = projects[active]
+  const hasImage = !missing.includes(image)
 
   return (
     <section className="work">

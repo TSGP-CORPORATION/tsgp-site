@@ -8,6 +8,7 @@ import WhatWeDo from './pages/WhatWeDo'
 import Industries from './pages/Industries'
 import OurWork from './pages/OurWork'
 import Insights from './pages/Insights'
+import Article from './pages/Article'
 import AboutUs from './pages/AboutUs'
 import ContactUs from './pages/ContactUs'
 import { routes } from './routes'
@@ -48,6 +49,7 @@ const App = () => {
           {routes.map(({ path, key }) => (
             <Route key={key} path={path} element={pages[key]} />
           ))}
+          <Route path="/insights/:slug" element={<Article />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
