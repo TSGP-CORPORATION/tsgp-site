@@ -1,8 +1,8 @@
 /* What we do: framed photo on the left, one sideways-scrolling card on the right */
 .offer {
   padding: 5rem 1.5rem;
-  background: #f7f5f2;
-  color: #1a1a1a;
+  background: var(--surface);
+  color: var(--foreground);
 }
 
 .offer__inner {
@@ -18,12 +18,12 @@
   position: relative;
 }
 
-/* Orange frame shifted down and to the left of the photo */
+/* Accent frame shifted down and to the left of the photo */
 .offer__media::before {
   content: '';
   position: absolute;
   inset: 3rem 6rem -0.75rem -0.75rem;
-  border: 3px solid #f5a623;
+  border: 3px solid var(--secondary);
 }
 
 .offer__media img {
@@ -35,20 +35,21 @@
 }
 
 .offer h2 {
+  font-family: var(--font-header);
   margin: 0 0 1.25rem;
-  color: #3a3a3a;
+  color: var(--foreground);
   font-size: clamp(1.75rem, 3.5vw, 2.25rem);
 }
 
 .offer h2::after {
   content: ' \2014';
-  color: #f5a623;
+  color: var(--secondary);
 }
 
 .offer__tabs {
   display: flex;
   gap: 1.75rem;
-  border-bottom: 1px solid #dddddd;
+  border-bottom: var(--border-width) solid var(--border);
 }
 
 .offer__tabs button {
@@ -56,15 +57,15 @@
   border: 0;
   border-bottom: 3px solid transparent;
   background: none;
-  color: #666666;
+  color: var(--foreground);
   font: inherit;
   font-weight: 700;
   cursor: pointer;
 }
 
 .offer__tabs button[aria-pressed='true'] {
-  color: #1a1a1a;
-  border-bottom-color: #f5a623;
+  color: var(--foreground);
+  border-bottom-color: var(--primary);
 }
 
 .offer__track {
@@ -93,6 +94,7 @@
 }
 
 .offer__slide h3 {
+  font-family: var(--font-header);
   margin: 0 0 0.75rem;
   font-size: 1.25rem;
 }
@@ -113,7 +115,7 @@
 
 .offer__slide li {
   padding-left: 0.75rem;
-  border-left: 3px solid #f5a623;
+  border-left: 3px solid var(--secondary);
   line-height: 1.4;
 }
 
@@ -121,15 +123,23 @@
   display: inline-block;
   margin-top: 0.75rem;
   padding: 0.8rem 1.75rem;
-  border-left: 5px solid #f5a623;
-  background: #3a3a3a;
-  color: #ffffff;
+  border-left: 5px solid var(--secondary);
+  background: var(--primary);
+  color: var(--background);
+  font-family: var(--font-header);
   font-weight: 700;
   text-decoration: none;
 }
 
 .offer__button:hover {
-  background: #1a1a1a;
+  background: color-mix(in srgb, var(--primary) 80%, black);
+}
+
+.offer a:focus-visible,
+.offer button:focus-visible,
+.offer__track:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
 @media (max-width: 800px) {

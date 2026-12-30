@@ -1,17 +1,11 @@
 import React from 'react'
+import { Link } from 'react-router'
 import { useLanguage } from '../../i18n/LanguageContext'
+import { routes } from '../../routes'
 import './Footer.css'
 
 const Footer = () => {
   const { t } = useLanguage()
-
-  const links = [
-    { href: '#home', label: t.nav.links.home },
-    { href: '#about', label: t.nav.links.about },
-    { href: '#services', label: t.nav.links.services },
-    { href: '#projects', label: t.nav.links.projects },
-    { href: '#contact', label: t.nav.links.contact },
-  ]
 
   return (
     <footer className="footer">
@@ -26,9 +20,9 @@ const Footer = () => {
         <div className="footer-section footer-links">
           <h3 className="footer-heading">{t.footer.quickLinks}</h3>
           <ul className="footer-menu">
-            {links.map((link) => (
-              <li key={link.href}>
-                <a href={link.href}>{link.label}</a>
+            {routes.map(({ path, key }) => (
+              <li key={key}>
+                <Link to={path}>{t.nav.links[key]}</Link>
               </li>
             ))}
           </ul>

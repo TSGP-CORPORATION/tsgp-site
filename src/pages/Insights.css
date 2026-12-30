@@ -1,8 +1,8 @@
 /* Insights list and article pages */
 .insights {
   padding: 4rem 1.5rem 5rem;
-  background: #ffffff;
-  color: #1a1a1a;
+  background: var(--background);
+  color: var(--foreground);
   text-align: left;
 }
 
@@ -13,6 +13,7 @@
 
 .insights__series {
   margin: 0 0 1.5rem;
+  font-family: var(--font-header);
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -22,30 +23,32 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   margin-bottom: 2rem;
-  background: #f5f5f5;
+  border: var(--border-width) solid var(--border);
+  background: var(--background);
 }
 
 .insight-card__image {
   min-height: 320px;
-  background-color: #3a3a3a;
+  background-color: var(--primary);
   background-position: center;
   background-size: cover;
 }
 
 .insight-card__text {
   padding: 2.5rem;
+  color: var(--muted);
   line-height: 1.7;
 }
 
 .insight-card__tags {
   margin: 0;
-  color: #666666;
+  color: var(--foreground);
   font-size: 0.8rem;
 }
 
 .insight-card h2 {
   margin: 0.75rem 0 1rem;
-  color: #1a1a1a;
+  color: var(--foreground);
   font-family: var(--font-header);
   font-size: clamp(1.4rem, 2.5vw, 1.9rem);
   line-height: 1.25;
@@ -53,10 +56,10 @@
 
 .insight-card a,
 .article__back {
-  color: #1a1a1a;
+  color: var(--foreground);
   font-weight: 700;
   text-decoration: none;
-  border-bottom: 2px solid #f5a623;
+  border-bottom: 2px solid var(--secondary);
 }
 
 /* A narrow column keeps long text comfortable to read */
@@ -64,7 +67,7 @@
   max-width: 720px;
   margin: 0 auto;
   padding: 4rem 1.5rem 5rem;
-  color: #222222;
+  color: var(--muted);
   font-family: var(--font-body);
   font-size: 1.1rem;
   line-height: 1.85;
@@ -77,10 +80,20 @@
 
 .article h2 {
   margin: 2.75rem 0 1rem;
-  color: #1a1a1a;
+  color: var(--foreground);
   font-family: var(--font-header);
   font-size: 1.6rem;
   line-height: 1.3;
+}
+
+/* The global reset removes spacing, so long text needs it back */
+.article p {
+  margin-bottom: 1.1rem;
+}
+
+.article ul {
+  margin-bottom: 1.1rem;
+  padding-left: 1.25rem;
 }
 
 .article li {
@@ -90,10 +103,17 @@
 .article blockquote {
   margin: 3rem 0;
   padding: 0.5rem 0 0.5rem 1.5rem;
-  border-left: 5px solid #f5a623;
+  border-left: 5px solid var(--secondary);
+  color: var(--foreground);
   font-size: 1.45rem;
   font-weight: 700;
   line-height: 1.5;
+}
+
+.insight-card a:focus-visible,
+.article a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
 @media (max-width: 800px) {

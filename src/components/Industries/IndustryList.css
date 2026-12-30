@@ -1,8 +1,8 @@
 /* Industries shown as a list of rows that open one at a time */
 .industry-list {
   padding: 3rem 1.5rem 5rem;
-  background: #ffffff;
-  color: #1a1a1a;
+  background: var(--background);
+  color: var(--foreground);
   text-align: left;
 }
 
@@ -12,7 +12,7 @@
 }
 
 .industry {
-  border-bottom: 1px solid #e5e5e5;
+  border-bottom: var(--border-width) solid var(--border);
   box-shadow: 0 0 0 transparent;
   transition: box-shadow 0.2s ease, border-color 0.2s ease;
 }
@@ -21,12 +21,13 @@
 .industry:hover,
 .industry:focus-within,
 .industry.open {
-  border-bottom-color: #f5a623;
-  box-shadow: 0 2px 0 #f5a623;
+  border-bottom-color: var(--secondary);
+  box-shadow: 0 2px 0 var(--secondary);
 }
 
 .industry h2 {
   margin: 0;
+  font-family: var(--font-header);
   font-size: 1.25rem;
   font-weight: 500;
 }
@@ -48,7 +49,7 @@
 
 .industry h2 span {
   padding-right: 1rem;
-  color: #f5a623;
+  color: var(--primary);
   font-size: 2.25rem;
   line-height: 1;
 }
@@ -60,21 +61,23 @@
 
 .industry__panel > p {
   margin: 0 0 1rem;
+  color: var(--muted);
   font-size: 1.1rem;
 }
 
 .industry__link {
-  color: #1a1a1a;
+  color: var(--foreground);
   font-weight: 700;
   text-decoration: none;
-  border-bottom: 2px solid #f5a623;
+  border-bottom: 2px solid var(--secondary);
 }
 
 .industry__story {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   margin-top: 2.5rem;
-  background: #f1f1f1;
+  border: var(--border-width) solid var(--border);
+  background: var(--background);
 }
 
 .industry__story-text {
@@ -87,13 +90,15 @@
 
 .industry__story h3 {
   margin: 0;
-  color: #1a1a1a;
+  color: var(--foreground);
+  font-family: var(--font-header);
   font-size: 1.75rem;
   line-height: 1.2;
 }
 
 .industry__story p {
   margin: 0;
+  color: var(--muted);
 }
 
 .industry__story-text .industry__link {
@@ -102,9 +107,15 @@
 
 .industry__story-image {
   min-height: 300px;
-  background-color: #3a3a3a;
+  background-color: var(--primary);
   background-position: center;
   background-size: cover;
+}
+
+.industry-list button:focus-visible,
+.industry-list a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
 @media (max-width: 700px) {

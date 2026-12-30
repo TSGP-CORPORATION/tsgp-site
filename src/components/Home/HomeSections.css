@@ -1,14 +1,14 @@
 .home-section {
   padding: 4rem 1.5rem;
-  color: #1a1a1a;
+  color: var(--foreground);
 }
 
 .home-section--light {
-  background: #ffffff;
+  background: var(--background);
 }
 
 .home-section--grey {
-  background: #f5f5f5;
+  background: var(--surface);
 }
 
 .home-section__inner {
@@ -18,6 +18,7 @@
 }
 
 .home-section h2 {
+  font-family: var(--font-header);
   margin: 0 0 1.5rem;
   font-size: clamp(1.5rem, 3vw, 2rem);
   color: inherit;
@@ -40,17 +41,18 @@
   flex: 1 1 230px;
   max-width: 440px;
   padding: 1.5rem;
-  background: #ffffff;
-  border: 1px solid #e5e5e5;
-  border-top: 3px solid #f5a623;
+  background: var(--background);
+  border: var(--border-width) solid var(--border);
+  border-top: 3px solid var(--secondary);
   border-radius: 4px;
   text-align: left;
   line-height: 1.6;
 }
 
 .home-card h3 {
+  font-family: var(--font-header);
   margin: 0 0 0.5rem;
-  color: #1a1a1a;
+  color: var(--foreground);
 }
 
 .home-card p {
@@ -63,15 +65,15 @@
   color: inherit;
   font-weight: 700;
   text-decoration: none;
-  border-bottom: 2px solid #f5a623;
+  border-bottom: 2px solid var(--secondary);
 }
 
 
 /* Introduction: text on the left, drawing on the right */
 .home-intro {
   padding: 4rem 1.5rem;
-  background: linear-gradient(180deg, #f4f4f4, #ffffff);
-  color: #1a1a1a;
+  background: linear-gradient(180deg, var(--surface), var(--background));
+  color: var(--foreground);
 }
 
 .home-intro__inner {
@@ -88,8 +90,9 @@
 }
 
 .home-intro h2 {
+  font-family: var(--font-header);
   margin: 0 0 1.25rem;
-  color: #3a3a3a;
+  color: var(--foreground);
   font-size: clamp(2rem, 4vw, 2.75rem);
 }
 
@@ -97,13 +100,14 @@
   margin: 0 0 1.75rem;
   font-size: 1.125rem;
   line-height: 1.75;
+  
 }
 
 .home-intro__link {
-  color: #3a3a3a;
+  color: var(--foreground);
   font-weight: 700;
   text-decoration: none;
-  border-bottom: 2px solid #f5a623;
+  border-bottom: 2px solid var(--secondary);
 }
 
 .home-intro__art {
@@ -119,8 +123,9 @@
 /* Closing invitation: statement on the left, button on the right */
 .home-invite {
   padding: 4rem 1.5rem;
-  background: #3a3a3a;
-  color: #ffffff;
+  background: var(--surface);
+  border-top: var(--border-width) solid var(--border);
+  color: var(--foreground);
 }
 
 .home-invite__inner {
@@ -134,6 +139,7 @@
 }
 
 .home-invite h2 {
+  font-family: var(--font-header);
   flex: 1 1 320px;
   max-width: 760px;
   margin: 0;
@@ -144,14 +150,25 @@
 
 .home-invite__button {
   padding: 1.1rem 2rem;
-  background: #f5a623;
-  color: #1a1a1a;
+  border: 2px solid var(--primary);
+  background: var(--primary);
+  color: var(--background);
+  font-family: var(--font-header);
   font-weight: 700;
   text-decoration: none;
 }
 
 .home-invite__button:hover {
-  background: #ffffff;
+  background: var(--background);
+  color: var(--primary);
+}
+
+/* Keyboard focus */
+.home-section a:focus-visible,
+.home-intro a:focus-visible,
+.home-invite a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
 /* Wide screens: four cards read better as two rows of two */

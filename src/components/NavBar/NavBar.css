@@ -6,13 +6,14 @@
   align-items: center;
   gap: 1rem;
   padding: 0.4rem 2rem;
-  background-color: #3a3a3a;
+  background-color: var(--background);
+  border-bottom: var(--border-width) solid var(--border);
   position: sticky;
   top: 0;
   box-sizing: border-box;
   z-index: 998;
   min-height: 20px;
-  max-height: 59px;
+  max-height: 70px;
 }
 
 .logo-container {
@@ -38,10 +39,11 @@
 }
 
 .menus a {
-  color: #ffffff;
+  color: var(--foreground);
   text-decoration: none;
-  font-size: 0.82rem;
-  font-weight: 500;
+  font-family: var(--font-nav);
+  font-size: 0.95rem;
+  font-weight: var(--weight-semibold);
   padding: 0.35rem 0.45rem;
   white-space: nowrap;
   border-bottom: 2px solid transparent;
@@ -49,19 +51,25 @@
 }
 
 .menus a:hover {
-  color: #F5A623;
+  background-color: var(--surface);
 }
 
 /* The page the visitor is on */
 .menus a.active {
-  color: #F5A623;
-  border-bottom-color: #F5A623;
+  border-bottom-color: var(--secondary);
+}
+
+/* Keyboard focus */
+.nav-bar a:focus-visible,
+.nav-bar button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 
 .language-switcher {
   display: inline-flex;
   flex-shrink: 0;
-  border: 1px solid rgba(255, 255, 255, 0.4);
+  border: var(--border-width) solid var(--border);
   border-radius: 4px;
   overflow: hidden;
 }
@@ -72,17 +80,27 @@
   padding: 0.3rem 0.5rem;
   border: 0;
   background: transparent;
-  color: #ffffff;
+  color: var(--foreground);
   cursor: pointer;
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-family: var(--font-nav);
+  font-size: 0.8rem;
+  font-weight: var(--weight-bold);
   transition: all 0.3s ease;
 }
 
-.language-button:hover,
+.language-button:hover {
+  background: var(--surface);
+}
+
 .language-button.active {
-  background: #F5A623;
-  color: #1a1a1a;
+  background: var(--primary);
+  color: var(--background);
+}
+
+/* The switcher clips outer outlines, so draw this one inside */
+.nav-bar .language-button:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: -4px;
 }
 
 .get-quote-btn {
@@ -90,20 +108,21 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.55rem 1rem;
-  border: 2px solid #ffffff;
+  border: 2px solid var(--primary);
   border-radius: 2px;
-  color: #ffffff;
+  background-color: var(--primary);
+  color: var(--background);
   text-decoration: none;
-  font-size: 0.82rem;
-  font-weight: 600;
+  font-family: var(--font-nav);
+  font-size: 0.9rem;
+  font-weight: var(--weight-semibold);
   white-space: nowrap;
   transition: all 0.3s ease;
 }
 
 .get-quote-btn:hover {
-  background-color: #F5A623;
-  border-color: #F5A623;
-  color: #1a1a1a;
+  background-color: var(--background);
+  color: var(--primary);
 }
 
 .get-quote-btn svg {
@@ -128,7 +147,7 @@
 .mobile-menu-toggle span {
   width: 28px;
   height: 3px;
-  background-color: #ffffff;
+  background-color: var(--primary);
   border-radius: 2px;
   transition: all 0.3s ease;
 }
@@ -175,7 +194,7 @@
     align-items: stretch;
     gap: 0;
     padding: 4.5rem 2rem 2rem;
-    background-color: #3a3a3a;
+    background-color: var(--background);
     box-shadow: -5px 0 15px rgba(0, 0, 0, 0.3);
     overflow-y: auto;
     transition: right 0.3s ease-in-out, visibility 0.3s;
@@ -195,11 +214,11 @@
   .menus a {
     font-size: 1rem;
     padding: 0.85rem 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: var(--border-width) solid var(--border);
   }
 
   .menus a.active {
-    border-bottom-color: #F5A623;
+    border-bottom: 2px solid var(--secondary);
   }
 
   .language-switcher {

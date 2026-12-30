@@ -3,8 +3,8 @@
   position: relative;
   overflow: hidden;
   padding: 6rem 1.5rem;
-  background: #ffffff;
-  color: #1a1a1a;
+  background: var(--background);
+  color: var(--foreground);
 }
 
 .sectors__wave {
@@ -13,7 +13,7 @@
   right: 0;
   width: 9rem;
   height: 100%;
-  fill: #fdecc9;
+  fill: var(--surface);
 }
 
 .sectors__inner {
@@ -31,30 +31,38 @@
 }
 
 .sectors h2 {
+  font-family: var(--font-header);
   margin: 0 0 1.25rem;
-  color: #3a3a3a;
+  color: var(--foreground);
   font-size: clamp(1.9rem, 3.5vw, 2.5rem);
   line-height: 1.2;
 }
 
 .sectors p {
   margin: 0 0 1.75rem;
-  color: #555555;
+  color: var(--muted);
   line-height: 1.7;
+  
 }
 
 .sectors__button {
   display: inline-block;
   padding: 0.7rem 1.4rem;
-  border: 2px solid #f5a623;
-  color: #3a3a3a;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  font-family: var(--font-header);
   font-weight: 700;
   text-decoration: none;
 }
 
 .sectors__button:hover {
-  background: #f5a623;
-  color: #1a1a1a;
+  background: var(--primary);
+  color: var(--background);
+}
+
+.sectors a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
 .sectors__grid {
@@ -77,8 +85,8 @@
   box-sizing: border-box;
   padding: 1.25rem 0.75rem;
   border-radius: 12px;
-  background: #ffffff;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.09);
+  background: var(--background);
+  box-shadow: 0 8px 30px color-mix(in srgb, var(--primary) 12%, transparent);
   color: inherit;
   text-align: center;
   text-decoration: none;
@@ -86,22 +94,23 @@
 }
 
 .sectors__card:hover {
-  box-shadow: 0 12px 36px rgba(245, 166, 35, 0.35);
+  box-shadow: 0 12px 36px color-mix(in srgb, var(--secondary) 55%, transparent);
 }
 
 .sectors__card svg {
   width: 64px;
   height: 64px;
-  fill: #fdecc9;
-  stroke: #3a3a3a;
+  fill: var(--border);
+  stroke: var(--primary);
   stroke-width: 2.5;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
 .sectors__card h3 {
+  font-family: var(--font-header);
   margin: 0;
-  color: #1a1a1a;
+  color: var(--foreground);
   font-size: 1rem;
   overflow-wrap: anywhere;
 }

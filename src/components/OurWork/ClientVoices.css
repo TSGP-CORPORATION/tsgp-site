@@ -1,20 +1,22 @@
 /* Testimonials: centred heading, then a panel with stacked quote cards */
 .voices {
   padding: 5rem 1.5rem;
-  background: #f5f5f5;
-  color: #1a1a1a;
+  background: var(--background);
+  border-top: var(--border-width) solid var(--border);
+  color: var(--foreground);
 }
 
 .voices__header {
   max-width: 640px;
   margin: 0 auto 3rem;
+  color: var(--muted);
   text-align: center;
   line-height: 1.7;
 }
 
 .voices h2 {
   margin: 0 0 1rem;
-  color: #1a1a1a;
+  color: var(--foreground);
   font-family: var(--font-header);
   font-size: clamp(2rem, 4.5vw, 3rem);
   line-height: 1.15;
@@ -25,8 +27,10 @@
   margin-top: 0.5rem;
   padding: 0.75rem 1.5rem;
   border-radius: 6px;
-  background: #3a3a3a;
-  color: #ffffff;
+  border: 2px solid var(--primary);
+  background: var(--primary);
+  color: var(--background);
+  font-family: var(--font-header);
   font-weight: 700;
   text-decoration: none;
 }
@@ -37,31 +41,32 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
-  border: 1px solid #e2e2e2;
+  border: var(--border-width) solid var(--border);
   /* faint dotted texture */
-  background: radial-gradient(#dddddd 1px, transparent 1px) 0 0 / 12px 12px, #fafafa;
+  background: radial-gradient(var(--border) 1px, transparent 1px) 0 0 / 12px 12px, var(--surface);
   text-align: left;
 }
 
 .voices__summary {
   align-self: stretch;
   padding: 3rem;
-  border-right: 1px solid #e2e2e2;
-  background: #fafafa;
+  border-right: var(--border-width) solid var(--border);
+  background: var(--surface);
 }
 
 .voices__label {
   display: inline-block;
   padding: 0.25rem 0.75rem;
-  border: 1px solid #dddddd;
-  border-left: 3px solid #f5a623;
-  background: #ffffff;
+  border: var(--border-width) solid var(--border);
+  border-left: 3px solid var(--secondary);
+  background: var(--background);
   font-size: 0.8rem;
 }
 
 .voices h3 {
   margin: 1.25rem 0 0;
-  color: #1a1a1a;
+  color: var(--foreground);
+  font-family: var(--font-header);
   font-size: clamp(1.6rem, 3vw, 2.25rem);
   line-height: 1.25;
 }
@@ -78,9 +83,9 @@
 .voices__cards figure {
   margin: 0;
   padding: 1.75rem;
-  border: 1px solid #eeeeee;
-  background: #ffffff;
-  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.1);
+  border: var(--border-width) solid var(--border);
+  background: var(--background);
+  box-shadow: 0 14px 35px color-mix(in srgb, var(--primary) 12%, transparent);
 }
 
 /* Cards lean slightly, alternating sides */
@@ -94,6 +99,7 @@
 
 .voices blockquote {
   margin: 0 0 1.5rem;
+  color: var(--muted);
   line-height: 1.8;
 }
 
@@ -111,7 +117,8 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: #f5a623;
+  background: var(--primary);
+  color: var(--background);
   font-weight: 700;
 }
 
@@ -121,7 +128,13 @@
 }
 
 .voices figcaption small {
-  color: #666666;
+  color: var(--muted);
+}
+
+.voices a:focus-visible,
+.voices button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
 @media (max-width: 800px) {
@@ -136,7 +149,7 @@
   .voices__summary {
     padding: 2rem 1.5rem;
     border-right: 0;
-    border-bottom: 1px solid #e2e2e2;
+    border-bottom: var(--border-width) solid var(--border);
   }
 
   .voices__cards {

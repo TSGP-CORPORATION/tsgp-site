@@ -1,7 +1,7 @@
 /* Contact page: inquiry type, then form beside contact details */
 .contact {
   padding: var(--space-3xl) 0;
-  background-color: var(--color-light-grey);
+  background-color: var(--surface);
   text-align: left;
 }
 
@@ -15,7 +15,7 @@
   margin: 0 0 var(--space-lg);
   font-family: var(--font-header);
   font-size: var(--text-2xl);
-  color: var(--color-dark);
+  color: var(--foreground);
 }
 
 .contact-types {
@@ -30,10 +30,10 @@
   flex-direction: column;
   gap: var(--space-xs);
   padding: var(--space-lg);
-  border: 2px solid transparent;
+  border: 2px solid var(--border);
   border-radius: var(--radius-md);
-  background: var(--color-white);
-  color: var(--color-dark);
+  background: var(--background);
+  color: var(--foreground);
   font-family: var(--font-body);
   font-size: var(--text-base);
   line-height: 1.5;
@@ -42,9 +42,22 @@
 }
 
 .contact-type[aria-pressed='true'] {
-  border-color: var(--color-accent);
-  background: #3a3a3a;
-  color: var(--color-white);
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--background);
+}
+
+.contact-type strong {
+  font-family: var(--font-header);
+}
+
+/* Descriptions are grey, except on the selected blue card */
+.contact-type span {
+  color: var(--muted);
+}
+
+.contact-type[aria-pressed='true'] span {
+  color: var(--background);
 }
 
 .contact-grid {
@@ -58,8 +71,9 @@
 .contact-info {
   padding: var(--space-xl);
   border-radius: var(--radius-lg);
-  background: var(--color-white);
+  background: var(--background);
   box-shadow: var(--shadow-sm);
+  color: var(--foreground);
 }
 
 .contact-form {
@@ -89,10 +103,10 @@
   box-sizing: border-box;
   width: 100%;
   padding: 0.875rem 1rem;
-  border: 1px solid var(--color-medium-grey);
+  border: var(--border-width) solid var(--muted);
   border-radius: var(--radius-md);
-  background: var(--color-white);
-  color: var(--color-text-dark);
+  background: var(--background);
+  color: var(--foreground);
   font-family: var(--font-body);
   font-size: var(--text-base);
 }
@@ -100,8 +114,8 @@
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
-  border-color: var(--color-accent);
-  outline: 2px solid var(--color-accent);
+  border-color: var(--primary);
+  outline: 2px solid var(--primary);
 }
 
 .form-group textarea {
@@ -117,10 +131,10 @@
 .form-submit {
   flex: 1 1 200px;
   padding: 1rem 2rem;
-  border: 2px solid var(--color-accent);
+  border: 2px solid var(--primary);
   border-radius: var(--radius-md);
-  background: var(--color-accent);
-  color: #1a1a1a;
+  background: var(--primary);
+  color: var(--background);
   font-family: var(--font-header);
   font-size: var(--text-base);
   font-weight: var(--weight-semibold);
@@ -131,13 +145,20 @@
 
 .form-submit--outline {
   background: transparent;
+  color: var(--primary);
+}
+
+.contact-type:focus-visible,
+.form-submit:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
 .contact-hint {
   margin: 0;
   font-family: var(--font-body);
   font-size: var(--text-sm);
-  color: var(--color-text-light);
+  color: var(--muted);
 }
 
 .contact-info h3 {
@@ -155,7 +176,7 @@
 
 .contact-info-item svg {
   flex-shrink: 0;
-  color: var(--color-accent);
+  color: var(--primary);
 }
 
 .contact-info-item h4 {
@@ -166,7 +187,7 @@
 .contact-info-item p {
   margin: 0;
   font-family: var(--font-body);
-  color: var(--color-text-light);
+  color: var(--muted);
   line-height: 1.6;
 }
 

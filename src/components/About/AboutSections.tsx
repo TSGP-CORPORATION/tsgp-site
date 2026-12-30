@@ -27,15 +27,13 @@ const Photo = ({ src, className, label }: { src: string; className: string; labe
 
 export const Greeting = () => {
   const { t } = useLanguage()
-  const { side, hello, subtitle, scroll, statProjects, statBranches } = t.aboutPage
-  const projects = useProjects()
+  const { side, hello, subtitle } = t.aboutPage
 
   return (
     <header className="about-hello">
       <p className="about-hello__side">{side}</p>
 
       <div className="about-hello__text">
-        
         <h1>{hello}</h1>
         <p>{subtitle}</p>
       </div>

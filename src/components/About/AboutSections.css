@@ -1,6 +1,6 @@
 /* About us page */
 .about-photo {
-  background-color: #dddddd;
+  background-color: var(--border);
   background-position: center;
   background-size: cover;
   border-radius: 6px;
@@ -12,8 +12,8 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   min-height: 620px;
   padding-left: 6rem;
-  background: #f3f3f3;
-  color: #1a1a1a;
+  background: var(--background);
+  color: var(--foreground);
   text-align: left;
 }
 
@@ -27,7 +27,7 @@
   align-items: center;
   gap: 1rem;
   margin: 0;
-  color: #777777;
+  color: var(--muted);
   font-size: 0.8rem;
   writing-mode: vertical-rl;
   transform: rotate(180deg);
@@ -37,7 +37,7 @@
   content: '';
   flex: 1;
   width: 1px;
-  background: #cccccc;
+  background: var(--border);
 }
 
 .about-hello__text {
@@ -48,34 +48,9 @@
   padding: 3rem 1.5rem 3rem 0;
 }
 
-.about-hello__stats {
-  display: flex;
-  gap: 2rem;
-  margin: 0 0 2rem;
-}
-
-/* Number above its label */
-.about-hello__stats div {
-  display: flex;
-  flex-direction: column-reverse;
-  max-width: 150px;
-}
-
-.about-hello__stats dd {
-  margin: 0;
-  font-size: 2.5rem;
-  line-height: 1;
-}
-
-.about-hello__stats dt {
-  margin-top: 0.4rem;
-  color: #666666;
-  font-size: 0.8rem;
-}
-
 .about-hello h1 {
   margin: 0;
-  color: #1a1a1a;
+  color: var(--foreground);
   font-family: var(--font-header);
   font-size: clamp(4.5rem, 12vw, 10rem);
   font-weight: 500;
@@ -84,13 +59,8 @@
 
 .about-hello__text > p {
   max-width: 420px;
+  color: var(--muted);
   line-height: 1.7;
-}
-
-.about-hello__text a {
-  margin-top: 2rem;
-  color: #1a1a1a;
-  text-decoration: none;
 }
 
 .about-hello__photo {
@@ -105,7 +75,7 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 3rem;
   scroll-margin-top: 83px;
-  color: #1a1a1a;
+  color: var(--muted);
   text-align: left;
   line-height: 1.7;
 }
@@ -113,19 +83,20 @@
 .about-who h2,
 .about-section h2 {
   margin: 0 0 1rem;
-  color: #1a1a1a;
+  color: var(--foreground);
   font-family: var(--font-header);
   font-size: clamp(1.75rem, 3.5vw, 2.25rem);
 }
 
 .about-who__card {
   padding: 1.5rem;
-  border: 1px solid #eeeeee;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+  border: var(--border-width) solid var(--border);
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--primary) 10%, transparent);
 }
 
 .about-who__card strong {
-  color: #f5a623;
+  color: var(--primary);
+  font-family: var(--font-header);
   font-size: 3.5rem;
   line-height: 1.1;
 }
@@ -149,19 +120,19 @@
 .about-who li {
   margin-bottom: 1.25rem;
   padding-left: 1rem;
-  border-left: 3px solid #f5a623;
+  border-left: 3px solid var(--secondary);
 }
 
 .about-section {
   padding: 5rem 1.5rem;
-  background: #ffffff;
-  color: #1a1a1a;
+  background: var(--background);
+  color: var(--muted);
   text-align: left;
   line-height: 1.7;
 }
 
 .about-section--grey {
-  background: #f5f5f5;
+  background: var(--surface);
 }
 
 .about-inner {
@@ -178,14 +149,14 @@
 
 .about-purpose article {
   padding: 2.5rem;
-  background: #3a3a3a;
-  border-top: 4px solid #f5a623;
-  color: #ffffff;
+  background: var(--primary);
+  border-top: 4px solid var(--secondary);
+  color: var(--background);
   font-size: 1.15rem;
 }
 
 .about-purpose h2 {
-  color: #ffffff;
+  color: var(--background);
 }
 
 .about-values {
@@ -199,13 +170,14 @@
 
 .about-values li {
   padding: 1.5rem;
-  background: #ffffff;
-  border-bottom: 3px solid #f5a623;
+  background: var(--background);
+  border-bottom: 3px solid var(--secondary);
 }
 
 .about-values h3 {
   margin: 0 0 0.5rem;
-  color: #1a1a1a;
+  color: var(--foreground);
+  font-family: var(--font-header);
 }
 
 .about-values p {
@@ -239,11 +211,13 @@
 
 .about-leaders figcaption strong {
   margin-top: 0.75rem;
+  color: var(--foreground);
+  font-family: var(--font-header);
   font-size: 1.15rem;
 }
 
 .about-leaders figcaption span {
-  color: #666666;
+  color: var(--muted);
 }
 
 @media (max-width: 800px) {

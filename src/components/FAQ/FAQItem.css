@@ -1,8 +1,8 @@
 /* FAQ Item */
 .faq-item {
-  background-color: var(--color-white);
+  background-color: var(--background);
   border-radius: 10px;
-  border: 1px solid #E2E8F0;
+  border: var(--border-width) solid var(--border);
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
   overflow: hidden;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -22,10 +22,9 @@
 }
 
 .faq-item:hover {
-  background-color: #F7FAFC;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--primary) 12%, transparent);
   transform: translateY(-2px);
-  border-color: #CBD5E0;
+  border-color: var(--secondary);
 }
 
 .faq-question {
@@ -42,12 +41,8 @@
   gap: var(--space-md);
 }
 
-.faq-question:hover {
-  background-color: rgba(253, 183, 20, 0.02);
-}
-
-.faq-question:focus {
-  outline: 2px solid #FDB714;
+.faq-question:focus-visible {
+  outline: 2px solid var(--primary);
   outline-offset: -2px;
 }
 
@@ -59,7 +54,7 @@
   font-family: var(--font-header);
   font-size: var(--text-lg);
   font-weight: var(--weight-semibold);
-  color: #2D3748;
+  color: var(--foreground);
   line-height: 1.5;
   padding-right: var(--space-md);
   flex: 1;
@@ -72,11 +67,10 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #FDB714;
+  background-color: var(--surface);
   border-radius: 8px;
-  color: #2D3748;
+  color: var(--primary);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 2px 4px rgba(253, 183, 20, 0.2);
 }
 
 .faq-toggle-icon svg {
@@ -84,7 +78,8 @@
 }
 
 .faq-item.open .faq-toggle-icon {
-  background-color: #FFC107;
+  background-color: var(--primary);
+  color: var(--background);
 }
 
 .faq-item.open .faq-toggle-icon svg {
@@ -92,9 +87,9 @@
 }
 
 .faq-question:hover .faq-toggle-icon {
-  background-color: #E09612;
+  background-color: var(--primary);
+  color: var(--background);
   transform: scale(1.1);
-  box-shadow: 0 4px 8px rgba(253, 183, 20, 0.3);
 }
 
 .faq-answer-wrapper {
@@ -108,7 +103,7 @@
   font-family: var(--font-body);
   font-size: var(--text-base);
   line-height: 1.7;
-  color: #718096;
+  color: var(--muted);
   animation: fadeIn 0.3s ease-in 0.15s backwards;
 }
 

@@ -1,0 +1,71 @@
+/** TSGP CORPORATION - Tokens CSS
+ * This file contains the design tokens used throughout the application.
+ * It defines colors, typography, spacing, and other design-related variables.
+ * These tokens can be referenced in other CSS files to maintain consistency.
+ */
+
+/* Fonts: Oswald for headings, Lora for body text, Chakra Petch for the navbar */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lora:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&display=swap');
+
+:root {
+  /* Palette colors */
+  --tsgp-light-blue: #6faedf;
+  --tsgp-dark-blue: #0b5b7c;
+  --tsgp-white: #ffffff;
+  --tsgp-gray: #767676;
+  --tsgp-border: #cfe0ea;
+  --tsgp-surface: #f3f8fb;
+
+  /* Roles */
+  --background: var(--tsgp-white);
+  --foreground: var(--tsgp-dark-blue);
+  --primary: var(--tsgp-dark-blue);
+  --secondary: var(--tsgp-light-blue);
+  --muted: var(--tsgp-gray);
+  --border: var(--tsgp-border);
+  --surface: var(--tsgp-surface);
+  --ring: var(--tsgp-light-blue);
+
+  /* Font families */
+  --font-header: 'Oswald', sans-serif; /* hero and section titles, buttons */
+  --font-body: 'Lora', serif;          /* paragraphs, forms */
+  --font-nav: 'Chakra Petch', sans-serif; /* navbar links and buttons */
+
+  /* Font weights */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Font sizes (they grow with the screen) */
+  --text-xs: clamp(0.65rem, 1.5vw, 0.75rem);
+  --text-sm: clamp(0.8rem, 2vw, 0.875rem);
+  --text-base: clamp(0.9rem, 2.2vw, 1rem);
+  --text-lg: clamp(1rem, 2.5vw, 1.125rem);
+  --text-xl: clamp(1.1rem, 2.8vw, 1.25rem);
+  --text-2xl: clamp(1.3rem, 3.2vw, 1.5rem);
+  --text-3xl: clamp(1.6rem, 4vw, 1.875rem);
+  --text-4xl: clamp(1.9rem, 5vw, 2.25rem);
+  --text-5xl: clamp(2.3rem, 6vw, 3rem);
+  --text-6xl: clamp(3rem, 7vw, 3.75rem);
+  --text-7xl: clamp(3.5rem, 8vw, 4.5rem);
+
+  /* Line heights */
+  --leading-title: 1.1;  /* hero titles */
+  --leading-heading: 1.25;
+  --leading-body: 1.7;
+
+  /* Letter spacing */
+  --tracking-title: 2px;    /* uppercase hero titles */
+  --tracking-button: 0.5px;
+
+  /* Borders */
+  --border-width: 1px;
+
+  /* Spacing */
+  --page-padding: 1.5rem;
+  --section-padding: 4rem;
+  --card-padding: 1.5rem;
+  --control-padding-x: 1rem;
+  --control-padding-y: 0.625rem;
+}

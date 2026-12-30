@@ -105,14 +105,14 @@
 }
 
 .hero-btn-primary {
-  background-color: var(--color-accent);
-  color: var(--color-dark);
-  border: 2px solid var(--color-accent);
+  background-color: var(--background);
+  color: var(--primary);
+  border: 2px solid var(--background);
 }
 
 .hero-btn-primary:hover {
-  background-color: var(--color-accent-hover);
-  border-color: var(--color-accent-hover);
+  background-color: var(--surface);
+  border-color: var(--secondary);
   box-shadow: var(--shadow-lg);
 }
 
@@ -131,15 +131,19 @@
 }
 
 .hero-btn-secondary:hover {
-  background-color: var(--color-white);
-  color: var(--color-dark);
+  background-color: rgba(255, 255, 255, 0.18);
   box-shadow: var(--shadow-lg);
+}
+
+.hero-btn:focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 3px;
 }
 
 .hero-tagline {
   margin: var(--space-xl) 0 0;
   padding-left: var(--space-sm);
-  border-left: 3px solid var(--color-accent);
+  border-left: 3px solid var(--secondary);
   font-family: var(--font-header);
   font-size: var(--text-lg);
   font-weight: var(--weight-medium);

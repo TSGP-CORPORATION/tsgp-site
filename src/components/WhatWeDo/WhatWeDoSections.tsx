@@ -88,7 +88,7 @@ export const Process = () => {
   const { title, steps } = t.whatWeDoPage.process
 
   return (
-    <section className="wwd-section wwd-section--grey">
+    <section className="wwd-section">
       <div className="wwd-inner">
         <h2>{title}</h2>
         <ol className="wwd-steps">
