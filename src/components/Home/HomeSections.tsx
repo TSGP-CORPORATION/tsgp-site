@@ -1,8 +1,10 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { useLanguage } from '../../i18n/LanguageContext'
-import TeamIllustration from './TeamIllustration'
 import './HomeSections.css'
+
+// Change this to the photo you want (file in the public folder)
+const INTRO_PHOTO = '/who-section.jpeg'
 
 type SectionProps = {
   title: string
@@ -51,8 +53,8 @@ export const Introduction = () => {
             {link} →
           </Link>
         </div>
-        <div className="home-intro__art">
-          <TeamIllustration />
+        <div className="home-intro__photo">
+          <img src={INTRO_PHOTO} alt="" loading="lazy" />
         </div>
       </div>
     </section>

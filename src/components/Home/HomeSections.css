@@ -69,7 +69,7 @@
 }
 
 
-/* Introduction: text on the left, drawing on the right */
+/* Introduction: text on the left, photo on the right */
 .home-intro {
   padding: 4rem 1.5rem;
   background: linear-gradient(180deg, var(--surface), var(--background));
@@ -110,14 +110,18 @@
   border-bottom: 2px solid var(--secondary);
 }
 
-.home-intro__art {
+.home-intro__photo {
   flex: 1.3 1 320px;
 }
 
-.home-intro__art svg {
+/* The pale blue background holds the space while the photo loads */
+.home-intro__photo img {
   display: block;
   width: 100%;
-  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+  background: var(--border);
 }
 
 /* Closing invitation: statement on the left, button on the right */
